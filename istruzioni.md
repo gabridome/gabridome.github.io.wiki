@@ -3,9 +3,11 @@ Il sistema Git, github e github pages costituiscono un insieme di strumenti molt
 
 ## Per cominciare (non esperti)
 
-Per partecipare:
+## Per partecipare:
 * Bisogna iscriversi a Github
-* Fare un fork di questo repository creando una copia sul proprio account github ### Per fare modifiche su una pagina
+* Fare un fork di questo repository creando una copia sul proprio account github 
+
+### Per fare modifiche su una pagina
 * Andare sul proprio repository su github (frutto del fork)
 * Individuare e cliccare sul file che si vuole modificare
 * Cliccare sull'icona della penna in alto a destra per entrare in modalità modifica
