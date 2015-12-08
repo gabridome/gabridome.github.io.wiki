@@ -7,17 +7,10 @@ Ho provato a fare un esperimento e ho preso dei template di bootstrap. In tre or
     
     gabridome.github.io
 
-Chiunque abbia idee, miglioramenti possibili, testi templates alternativi può:
+Chiunque abbia idee, miglioramenti possibili, testi e templates alternativi è invitato a:
 
-1. clonare il sito sul suo computer: git clone https://github.com/gabridome/gabridome.github.io.git
-2. lanciare il file index.html come file locale dentro la directory gabridome.github.io che viene creata
-3. vedere la copia in locale del sito e modificare a piacimento il sito
+Forkare il repository attualmente su github.com/gabridome/gabridome.github.io e aprire pull requests possibilmente sotto nuove branches quando vuole proporre il le modifiche.
 
-Non abbiamo ancora pensato alla politica di "committing".
-Potrei aprire una branch per ogni progetto che ci piace e dare la possibilità di scrivere nel mio spazio a chi la porta avanti prima che diventi ufficiale
-oppure il contributore potrebbe aprire un suo sito github.io e mandarci il link per la valutazione
-oppure potrebbe mandare lo zip del sito e farlo valutare
-...
-Penso che la cosa migliore sia instaurare un sistema di pull requests ma chiederei a chi è esperto nell'utilizzo collaborativo di github come impostare una politica snella ma collaborativa.
+Se riesce a farle vedere su un sito github pages è meglio.
 
-Dai dite la vostra!!!
+[[Qui|istruzioni]] trovate delle istruzioni di minima per modifiche senza usare git o installare una copia del sito sul proprio computer.
