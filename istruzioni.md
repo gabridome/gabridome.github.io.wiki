@@ -3,7 +3,7 @@ Il sistema Git, github e github pages costituiscono un insieme di strumenti molt
 
 ## Per cominciare (non esperti)
 
-## Per partecipare:
+### Per partecipare:
 * Bisogna iscriversi a Github
 * Fare un fork di questo repository creando una copia sul proprio account github 
 
