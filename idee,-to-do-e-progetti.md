@@ -7,7 +7,9 @@
   2. link a siti esterni con articoli di associati
   3. Articoli interni al sito 
 6. monitoraggio Telegram, Twitter, google+ etc. per notizie attorno all'organizzazione (redazionale)
-7. ...
+7.. [meta] screencast su come mantenere il sito
+8. ...
+
 
  
 
