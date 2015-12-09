@@ -13,4 +13,5 @@ Forkare il repository attualmente su github.com/gabridome/gabridome.github.io e 
 
 Se riesce a farle vedere su un sito github pages è meglio.
 
-[[Qui|istruzioni]] trovate delle istruzioni di minima per modifiche senza usare git o installare una copia del sito sul proprio computer.
+* **[[Qui trovate delle istruzioni | istruzioni]]** di minima per modifiche senza usare git o installare una copia del sito sul proprio computer.
+* **[[Le idee da sviluppare | idee]]** che possono diventare tante branch.
