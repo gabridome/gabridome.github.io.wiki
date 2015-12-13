@@ -9,9 +9,7 @@ Ho provato a fare un esperimento e ho preso dei template di bootstrap. In tre or
 
 Dopo un pò di giorni mi sono reso conto che mantenere la consistenza e l'uniformità del sito era un incubo senza un sistema di templating. Per fortuna github pages ne ha uno integrato ottimo ed open source: jekyll. Così l' ho usato. E' più complicato modificare le parti perchè devi sapere dove mettere le mani ma il risultato è virale su tutto il sito senza problemi di distrazioni e broken links.
 
-Chiunque abbia idee, miglioramenti possibili, testi e templates alternativi è invitato a:
-
-Leggete le [FAQ] per manutenzionare e cambiare il sito.
+Chiunque abbia idee, miglioramenti possibili, testi e templates alternativi è invitato a Leggere le [FAQ] per manutenzionare e cambiare il sito.
 
 Se siete esperti o smanettoni usate git, forkate il repository (tenetelo sincronizzato), installatevi github-pages in locale  e aprite pull requests.
 Se riesce a farle vedere su un sito github pages è meglio.
