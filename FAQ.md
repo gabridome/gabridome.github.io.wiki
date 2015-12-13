@@ -90,5 +90,9 @@ Il file da modificare è
 [Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
 
 ### Vorrei modificare il piè di pagina del sito. Come faccio?
+Il file da modificare è
+
+**_includes/footer.html**
+
 
 [Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
