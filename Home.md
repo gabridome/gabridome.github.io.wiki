@@ -11,9 +11,10 @@ Dopo un pò di giorni mi sono reso conto che mantenere la consistenza e l'unifor
 
 Chiunque abbia idee, miglioramenti possibili, testi e templates alternativi è invitato a:
 
-Forkare il repository attualmente su github.com/gabridome/gabridome.github.io e aprire pull requests possibilmente sotto nuove branches quando vuole proporre il le modifiche.
+Leggete le [FAQ] per manutenzionare e cambiare il sito.
 
+Se siete esperti o smanettoni usate git, forkate il repository (tenetelo sincronizzato), installatevi github-pages in locale  e aprite pull requests.
 Se riesce a farle vedere su un sito github pages è meglio.
 
-* **[[Qui trovate delle istruzioni | FAQ]]** di minima per modifiche senza usare git o installare una copia del sito sul proprio computer.
+* **[[Qui trovate delle istruzioni | FAQ]]** di minima per modifiche senza usare git, forkare  o installare una copia del sito sul proprio computer.
 * **[[Le idee da sviluppare | idee,-to-do-e-progetti]]** che possono diventare tante branch.
