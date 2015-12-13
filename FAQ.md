@@ -59,6 +59,15 @@ ruolo: presidente AssoB.it
 3. individuare il testo nel codice HTML, modificare a piacere 
 4. aprire una pull request
 
+### Vorrei creare una pagina del sito (non nei post) come faccio?
+
+La cosa più veloce è cambiare il codice html di una pagina esistente es: [about.html](https://github.com/gabridome/gabridome.github.io/blob/master/about.html) e dentro la pagina principale del repository cliccare "new file".
+Dare il nome al file e nella finestra di modifica incollare il codice e modificare il contenuto di about precedentemente copiato.
+
+E' da tenere as mente che questa pagina non è "linkata" da nessun altra esistente e quindi irraggiungibile senza il link preciso.
+
+Si potrebbe creare un post ad hoc o inserire la pagina nella navbar ma è sempre meglio tenere questa molto sintetica.
+
 ### Le immagini delle pagine non sono appropriate come faccio a cambiarle?
 
 Le immagini sono inserite nella variabile bgimg che è scritta all'inizio della pagina
