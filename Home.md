@@ -7,6 +7,8 @@ Ho provato a fare un esperimento e ho preso dei template di bootstrap. In tre or
     
     gabridome.github.io
 
+Dopo un pò di giorni mi sono reso conto che mantenere la consistenza e l'uniformità del sito era un incubo senza un sistema di templating. Per fortuna github pages ne ha uno integrato ottimo ed open source: jekyll. Così l' ho usato. E' più complicato modificare le parti perchè devi sapere dove mettere le mani ma il risultato è virale su tutto il sito senza problemi di distrazioni e broken links.
+
 Chiunque abbia idee, miglioramenti possibili, testi e templates alternativi è invitato a:
 
 Forkare il repository attualmente su github.com/gabridome/gabridome.github.io e aprire pull requests possibilmente sotto nuove branches quando vuole proporre il le modifiche.
