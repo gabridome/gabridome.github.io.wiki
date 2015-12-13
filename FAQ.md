@@ -43,3 +43,19 @@ ruolo: presidente AssoB.it
 2. in alto a destra nella finestra di modifica c'è il simbolo della matita. E' per modificare il sito
 3. individuare il testo nel codice HTML, modificare a piacere 
 4. aprire una pull request
+
+### Le immagini delle pagine non sono appropriate come faccio a cambiarle?
+
+Le immagini sono inserite nella variabile bgimg che è scritta all'inizio della pagina
+es nella pagina about.html: 
+```
+---
+layout: default
+title: Assob.it
+sub-title: Chi siamo
+bgimg: img/about-bg.jpg   <<<<
+---
+```
+Puoi seguire le istruzioni relative alla modifica della pagina (non nei post).
+
+
