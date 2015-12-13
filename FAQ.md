@@ -58,4 +58,22 @@ bgimg: img/about-bg.jpg   <<<<
 ```
 Puoi seguire le istruzioni relative alla modifica della pagina (non nei post).
 
+### Vorrei cambiare alcuni elementi del CSS come faccio?
 
+Modifica [Il foglio di stile del template](https://github.com/gabridome/gabridome.github.io/blob/master/css/clean-blog.min.css). Puoi anche modificare il codice HTML della pagina se non è una modifica che vuoi che si rifletta su tutto il sito o non vuoi creare una classe "semantica".
+
+### Vorrei cambiare la struttura di tutte le pagine. come faccio?
+
+Il layout di più alto livello sta nel file **_layout/default.html** a cui quasi tutti i files si richiamano nella variabile layout. 
+Basta modificare quindi questo layout.
+
+### Vorrei modificare il testo o i link nella barra di navigazione (il menù in alto), nell'elemento head, nella parte alta di tutte le pagine (elemento header) oppure nel piè di pagina del sito. Come faccio?
+
+Le componenti che si ripetono sono nella sezione _includes. sono i files:
+
+* head.html
+* navbar.html
+* header.html
+* footer.html
+
+Basta modificare quelle.
