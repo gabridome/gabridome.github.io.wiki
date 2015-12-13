@@ -67,13 +67,28 @@ Modifica [Il foglio di stile del template](https://github.com/gabridome/gabridom
 Il layout di più alto livello sta nel file **_layout/default.html** a cui quasi tutti i files si richiamano nella variabile layout. 
 Basta modificare quindi questo layout. [Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
 
-### Vorrei modificare il testo o i link nella barra di navigazione (il menù in alto), nell'elemento head, nella parte alta di tutte le pagine (elemento header) oppure nel piè di pagina del sito. Come faccio?
+### Vorrei modificare il testo o i link nella barra di navigazione (il menù in alto)
 
-Le componenti che si ripetono sono nella sezione _includes. sono i files:
+Il file da modificare è:
+**_includes/navbar.html**
 
-* _includes/head.html
-* _includes/navbar.html
-* _includes/header.html
-* _includes/footer.html
+[Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+###Vorrei modificare l'elemento head (i meta, il link al file css etc) 
 
-Basta modificare quelle. [Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+Il file da modificare è
+**_includes/head.html**
+
+[Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+
+
+### Vorrei modificare la parte alta di tutte le pagine (elemento header)
+
+Il file da modificare è
+
+**_includes/header.html**
+
+[Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+
+### Vorrei modificare il piè di pagina del sito. Come faccio?
+
+[Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
