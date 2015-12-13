@@ -14,6 +14,14 @@
 
 [Vorrei modificare la barra di navigazione](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-testo-o-i-link-nella-barra-di-navigazione-il-men%C3%B9-in-alto)
 
+[Modificare la barra di navigazione](#vorrei-modificare-il-testo-o-i-link-nella-barra-di-navigazione-il-men%C3%B9-in-alto)
+
+[Modificare l'head](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-lelemento-head-i-meta-il-link-al-file-css-etc)
+
+[Modificare l'header](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-la-parte-alta-di-tutte-le-pagine-elemento-header)
+
+[Modificare il piè di pagina](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-pi%C3%A8-di-pagina-del-sito-come-faccio)
+
 ### Vorrei aggiungere un link a un mio post su un altro sito. come faccio?
 
 La maniera più semplice (senza usare git e senza fare copie locali del sito):
