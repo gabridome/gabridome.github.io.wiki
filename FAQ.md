@@ -76,4 +76,4 @@ Le componenti che si ripetono sono nella sezione _includes. sono i files:
 * _includes/header.html
 * _includes/footer.html
 
-Basta modificare quelle. [Qui le istruzioni](#Vorrei-modificare-il-contenuto-di-una-pagina-del-sito-(non nei post)-come-faccio?
+Basta modificare quelle. [Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
