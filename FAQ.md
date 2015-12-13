@@ -2,8 +2,9 @@
 
 [Vorrei aggiungere un post al sito](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
 
-
 [Vorrei modificare Una pagina del sito (non nei post)](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+
+[Vorrei creare Una pagina del sito (non nei post)](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-creare-una-pagina-del-sito-non-nei-post-come-faccio)
 
 [Vorrei cambiare le immagini delle pagine](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#le-immagini-delle-pagine-non-sono-appropriate-come-faccio-a-cambiarle)
 
