@@ -1,3 +1,18 @@
+[Vorrei aggiungere un link a un post esterno nel sito](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
+
+[Vorrei aggiungere un post al sito](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
+
+
+[Vorrei modificare Una pagina del sito (non nei post)](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+
+[Vorrei cambiare le immagini delle pagine](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#le-immagini-delle-pagine-non-sono-appropriate-come-faccio-a-cambiarle)
+
+[Vorrei modificare i fogli di stile](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-cambiare-alcuni-elementi-del-css-come-faccio)
+
+[Vorrei modificare la struttura delle pagine](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-cambiare-la-struttura-di-tutte-le-pagine-come-faccio)
+
+[Vorrei modificare la barra di navigazione](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-testo-o-i-link-nella-barra-di-navigazione-il-men%C3%B9-in-alto)
+
 ### Vorrei aggiungere un link a un mio post su un altro sito. come faccio?
 
 La maniera più semplice (senza usare git e senza fare copie locali del sito):
