@@ -1,4 +1,4 @@
-###Vorrei aggiungere un link a un mio post su un altro sito. come faccio?
+### Vorrei aggiungere un link a un mio post su un altro sito. come faccio?
 
 Ma maniera più semplice (senza usare git e senza fare copie locali del sito):
 
@@ -16,4 +16,24 @@ ruolo: Membro fondatore AssoB.it
 ---
 Scrivere qui un brevissimo riassunto dell'articolo.
 ```
+5. Infine creare la pull request premendo il tasto verde sotto e compilando i campi richiesti.
+
+### Voglio creare un post il cui contenuto sia ospitato da AssoB.it
+### Vorrei aggiungere un link a un mio post su un altro sito. come faccio?
+
+Ma maniera più semplice (senza usare git e senza fare copie locali del sito):
+
+1. Andare sul repository (http://github.com/gabridome.github.io) e spostarsi nella directory "_post"
+2. cliccare su "new file"
+3. chiamare il nuovo file con data e titolo nella forma: AAAA-MM-GG-titoloDell'articolo.md
+4. scrivere all'inizio del file i campi riportati e sotto un riassunto come nell'esempio qui sotto:
+```
+---
+layout: post
+img: https://jekyllrb.com/img/logo-2x.png
+membro: Gabriele Domenichini
+ruolo: presidente AssoB.it
+---
+```
+4. Scrivere l'articolo sotto a `---` con il [linguaggio Markdown](https://help.github.com/articles/markdown-basics/)
 5. Infine creare la pull request premendo il tasto verde sotto e compilando i campi richiesti.
