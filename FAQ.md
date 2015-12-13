@@ -1,0 +1,17 @@
+*Vorrei aggiungere un link a un mio post su un altro sito. come faccio?*
+
+Ma maniera più semplice (senza usare git e senza fare copie locali del sito):
+1. Andare sul repository (http://github.com/gabridome.github.io) e spostarsi nella directory "_post"
+2. cliccare su "new file"
+3. chiamare il nuovo file con data e titolo nella forma: AAAA-MM-GG-titoloDell'articolo.md
+4. scrivere all'inizio del file i campi:
+```
+---
+layout: post
+external_url: http://www.assob.it/index.php/2015/09/18/intervista-a-guido-baroncini-turricchia/
+img: http://www.assob.it/wp-content/uploads/2015/09/intervista-a-Guido-Baroncini-Turricchia.png
+membro: Guido Baroncini Turricchia
+ruolo: Membro fondatore AssoB.it
+---
+````
+5. creare la pull request.
