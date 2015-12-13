@@ -127,7 +127,7 @@ Il file da modificare è
 Clona il repository e tienilo sincronizzato col tuo. Installa github-pages
 
 ```
-gem github-pages
+gem install github-pages
 ```
 
 Per avere la preview del sito:
