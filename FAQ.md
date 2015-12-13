@@ -71,9 +71,9 @@ Basta modificare quindi questo layout.
 
 Le componenti che si ripetono sono nella sezione _includes. sono i files:
 
-* head.html
-* navbar.html
-* header.html
-* footer.html
+* _includes/head.html
+* _includes/navbar.html
+* _includes/header.html
+* _includes/footer.html
 
-Basta modificare quelle.
+Basta modificare quelle. [Qui le istruzioni](#Vorrei-modificare-il-contenuto-di-una-pagina-del-sito-(non nei post)-come-faccio?
