@@ -1,4 +1,4 @@
-*Vorrei aggiungere un link a un mio post su un altro sito. come faccio?*
+**Vorrei aggiungere un link a un mio post su un altro sito. come faccio?**
 
 Ma maniera più semplice (senza usare git e senza fare copie locali del sito):
 
