@@ -2,7 +2,7 @@
 
 La maniera più semplice (senza usare git e senza fare copie locali del sito):
 
-1. Andare sul repository (http://github.com/gabridome.github.io) e spostarsi nella directory "_post"
+1. Andare sul repository (http://github.com/gabridome/gabridome.github.io) e spostarsi nella directory "_post"
 2. cliccare su "new file"
 3. chiamare il nuovo file con data e titolo nella forma: AAAA-MM-GG-titoloDell'articolo.md
 4. scrivere all'inizio del file i campi riportati e sotto un riassunto come nell'esempio qui sotto:
@@ -22,7 +22,7 @@ Scrivere qui un brevissimo riassunto dell'articolo.
 
 La maniera più semplice (senza usare git e senza fare copie locali del sito):
 
-1. Andare sul repository (http://github.com/gabridome.github.io) e spostarsi nella directory "_post"
+1. Andare sul repository (http://github.com/gabridome/gabridome.github.io) e spostarsi nella directory "_post"
 2. cliccare su "new file"
 3. chiamare il nuovo file con data e titolo nella forma: AAAA-MM-GG-titoloDell'articolo.md
 4. scrivere all'inizio del file i campi riportati e sotto un riassunto come nell'esempio qui sotto:
