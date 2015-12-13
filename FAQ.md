@@ -22,6 +22,11 @@
 
 [Modificare il piè di pagina](#vorrei-modificare-il-pi%C3%A8-di-pagina-del-sito-come-faccio)
 
+
+[Modificare il sito utilizzando git]
+https://github.com/gabridome/gabridome.github.io/wiki/FAQ#ma-io-sono-un-esperto-voglio-usare-git-e-jekyll
+
+
 ### Vorrei aggiungere un link a un mio post su un altro sito. come faccio?
 
 La maniera più semplice (senza usare git e senza fare copie locali del sito):
