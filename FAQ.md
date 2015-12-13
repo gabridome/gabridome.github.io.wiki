@@ -127,5 +127,22 @@ Il file da modificare è
 
 **_includes/footer.html**
 
-
 [Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+
+### Ma io sono un esperto. Voglio usare git e jekyll
+
+Clona il repository e tienilo sincronizzato col tuo. Installa github-pages
+
+```
+gem github-pages
+```
+
+Per avere la preview del sito:
+
+```
+jekyll build _directoryRepository_
+cd _directoryRepository_
+jekyll serve --watch
+```
+
+La preview di ciò che modificate nel repository sarà all'indirizzo: http://127.0.0.1:4000.
