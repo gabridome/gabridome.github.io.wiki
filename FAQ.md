@@ -5,7 +5,7 @@ Ma maniera più semplice (senza usare git e senza fare copie locali del sito):
 1. Andare sul repository (http://github.com/gabridome.github.io) e spostarsi nella directory "_post"
 2. cliccare su "new file"
 3. chiamare il nuovo file con data e titolo nella forma: AAAA-MM-GG-titoloDell'articolo.md
-4. scrivere all'inizio del file i campi:
+4. scrivere all'inizio del file i campi riportati in esempio e sotto un riassunto:
 ```
 ---
 layout: post
@@ -14,5 +14,6 @@ img: http://www.assob.it/wp-content/uploads/2015/09/intervista-a-Guido-Baroncini
 membro: Guido Baroncini Turricchia
 ruolo: Membro fondatore AssoB.it
 ---
+Scrivere qui un brevissimo riassunto dell'articolo.
 ```
-5. creare la pull request.
+5. Infine creare la pull request.
