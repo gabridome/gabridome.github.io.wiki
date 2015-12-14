@@ -5,6 +5,7 @@ Segue un sommario delle domande con link alle risposte:
 * [Vorrei **aggiungere un link** a un post esterno nel sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
 * [Vorrei **aggiungere un post** al sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
 * [Vorrei **modificare Una pagina** del sito (non nei post)](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+* [Vorrei **modificare un file** del sito (non nei post)](#vorrei-modificare-il-contenuto-di-un-file-sul-sito-come-faccio)
 * [Vorrei **creare Una pagina** del sito (non nei post)](#vorrei-creare-una-pagina-del-sito-non-nei-post-come-faccio)
 * [Vorrei **cambiare le immagini** delle pagine](#le-immagini-delle-pagine-non-sono-appropriate-come-faccio-a-cambiarle)
 * [Vorrei modificare i **fogli di stile**](#vorrei-cambiare-alcuni-elementi-del-css-come-faccio)
