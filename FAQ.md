@@ -78,11 +78,11 @@ ruolo: presidente AssoB.it
 ![propose-file-change](http://gabridome.github.io/meta/img/propose-file-change.jpg)
 *videata per salvare il contenuto e aprire una pull request al termine delle modifiche*
 
-![comparing-changes](http://gabridome.gihub.io/meta/img/comparing-changes.jpg)
+![comparing-changes](http://gabridome.github.io/meta/img/comparing-changes.jpg)
 *la videata successiva vi dà la possibilità di comprare le due versioni
 
 
-![open-a-pull-request](http://gabridome.gihub.io/meta/img/open-a-pull-request.jpg)
+![open-a-pull-request](http://gabridome.github.io/meta/img/open-a-pull-request.jpg)
 *quella dopo è quella che vi dà proprio la possibilità di aprire la pull request*
 
 
