@@ -2,6 +2,7 @@
  
 Segue un sommario delle domande con link alle risposte:
 * [**Per cominciare**](#cosa-devo-fare-per-cominciare)
+* cos'è una pull request?
 * [Vorrei **aggiungere un link** a un post esterno nel sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
 * [Vorrei **aggiungere un post** al sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
 * [Vorrei **modificare Una pagina** del sito (non nei post)](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
@@ -21,6 +22,41 @@ Unico prerequisito è essere iscritti a [github](http://github.com).
 Entrate in github con le vostre credenziali e andate sul repository del sito (adesso è provvisoriamente https://github.com/gabridome/gabridome.github.io). Lì troverete i file del sito che potrete modificare.
 
 Nel momento in cui farete la prima modifica il repository del sito verrà duplicato (con un fork) sul vostro account e in realtà voi modificherete la vostra copia e aprirete delle richieste di "adozione" delle vostre modifiche dentro al repository del sito (pull requests).
+
+## Cos'è una pull request?
+
+Come utenti non abbiamo accesso in scrittura al repository dov'è contenuto il sito.
+Github ci permette di aprire delle richieste di modifica del sito ufficiale tramite richieste ufficiali di incorporazione nel seguente modo:
+
+1. Crea un fork (un duplicato collegato al repository originale) nel nostro account
+2. Ogni modifica che facciamo al nostro duplicato del sito ufficiale crea in automatico una "pull request" che è una richiesta fatta ai manutentori del sito ufficiale di "tirare dentro" a questo le modifiche che abbiamo fatto. Creiamo in sintesi delle **"Pull requests"**.
+3. Queste vengono esaminate dai manutentori ufficiali e possibilmente "fuse" (merge) con il sito ufficiale attraverso un commit (cambiamento di stato del sito).
+
+Quando vogliamo creare la pull request dopo aver fatto una modifica sul nostro fork ci si presenta la videata di richiesta di modifica del sito ufficiale:
+
+![propose-file-change](http://gabridome.github.io/meta/img/propose-file-change.jpg)
+*videata per salvare il contenuto e aprire una pull request al termine delle modifiche*
+
+---
+Una volta cominciato il processo ci fanno esaminare l'impatto che il cambiamento ha sul repository ufficiale.
+
+![comparing-changes](http://gabridome.github.io/meta/img/comparing-changes.jpg)
+*la videata successiva vi dà la possibilità di comparare le due versioni
+
+---
+l'ultimo passaggio dà la possibilità di commentare e giustificare la richiesta.
+
+![open-a-pull-request](http://gabridome.github.io/meta/img/open-a-pull-request.jpg)
+*quella dopo è quella che vi dà proprio la possibilità di aprire la pull request*
+
+---
+
+![request opened](http://gabridome.github.io/meta/img/opened.jpg)
+*La richiesta è stata aperta*
+
+---
+
+
 
 ### Vorrei aggiungere un link a un mio post su un altro sito. come faccio?
 
@@ -74,26 +110,6 @@ ruolo: presidente AssoB.it
 2. in alto a destra nella finestra di modifica c'è il simbolo della matita. E' per modificare il sito
 3. individuare il testo nel codice HTML, modificare a piacere 
 4. aprire una pull request
-
-![propose-file-change](http://gabridome.github.io/meta/img/propose-file-change.jpg)
-*videata per salvare il contenuto e aprire una pull request al termine delle modifiche*
-
----
-
-![comparing-changes](http://gabridome.github.io/meta/img/comparing-changes.jpg)
-*la videata successiva vi dà la possibilità di comprare le due versioni
-
----
-
-![open-a-pull-request](http://gabridome.github.io/meta/img/open-a-pull-request.jpg)
-*quella dopo è quella che vi dà proprio la possibilità di aprire la pull request*
-
----
-
-![request opened](http://gabridome.github.io/meta/img/opened.jpg)
-*La richiesta è stata aperta*
-
----
 
 ### Vorrei creare una file pagina html sul sito. Come faccio?
 
