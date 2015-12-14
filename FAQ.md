@@ -1,6 +1,6 @@
 # Istruzioni per utenti non esperti di git
 
-Unico prerequisito è essere iscritti a [github](http://github.com)
+http://gabridome.github.com/gabridome/gabridome.github.io) 
 Segue un sommario delle domande con link alle risposte:
 * [Vorrei **aggiungere un link** a un post esterno nel sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
 * [Vorrei **aggiungere un post** al sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
@@ -15,6 +15,10 @@ Segue un sommario delle domande con link alle risposte:
 * [Modificare **l'header**](h#vorrei-modificare-la-parte-alta-di-tutte-le-pagine-elemento-header)
 * [Modificare il **piè di pagina**](#vorrei-modificare-il-pi%C3%A8-di-pagina-del-sito-come-faccio)
 * [Modificare il sito **utilizzando git**](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#ma-io-sono-un-esperto-voglio-usare-git-e-jekyll)
+
+### Cosa devo fare per cominciare
+Unico prerequisito è essere iscritti a [github](http://github.com).
+Entrate in github con le vostre credenziali e andate sul repository del sito (adesso è provvisoriamente) https://github.com/gabridome/gabridome.github.io. Lì troverete i file del sito che potrete modificare
 
 ### Vorrei aggiungere un link a un mio post su un altro sito. come faccio?
 
