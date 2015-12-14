@@ -12,8 +12,8 @@ il file ha la seguente struttura (con esempio)
   descrizione: Da sempre interessato alla tecnologia, dopo avere gestito i sistemi informativi di due società si è appassionato ai Bitcoin e li segue dal 2011.
   immagine:img/gabriele.domenichini.jpg
 
-- nome: Nome e Cognome #altro socio
-  ruolo: può essere semplicemente "membro"
+- nome: Nome e Cognome # altro socio
+  ruolo: "membro" # semplice ed essenziale
   descrizione: la descrizione di come il membro vuole essere conosciuto
 
 ```
