@@ -1,7 +1,7 @@
 # Istruzioni per utenti non esperti di git
  
 Segue un sommario delle domande con link alle risposte:
-
+* [**Per cominciare**](#come-fare-per-cominciare)
 * [Vorrei **aggiungere un link** a un post esterno nel sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
 * [Vorrei **aggiungere un post** al sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
 * [Vorrei **modificare Una pagina** del sito (non nei post)](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
