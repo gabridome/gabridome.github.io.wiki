@@ -76,7 +76,7 @@ ruolo: Membro fondatore AssoB.it
 ---
 Scrivere qui un brevissimo riassunto dell'articolo.
 ```
-5. Infine creare la pull request premendo il tasto verde sotto e compilando i campi richiesti.
+5. Infine creare la [pull request](#cos%C3%A8-una-pull-request) premendo il tasto verde sotto e compilando i campi richiesti.
 
 ### Voglio creare un post il cui contenuto sia ospitato da AssoB.it
 
@@ -95,21 +95,21 @@ ruolo: presidente AssoB.it
 ---
 ```
 4. Scrivere l'articolo sotto a `---` con il [linguaggio Markdown](https://help.github.com/articles/markdown-basics/)
-5. Infine creare la pull request premendo il tasto verde sotto e compilando i campi richiesti.
+5. Infine creare la [pull request](#cos%C3%A8-una-pull-request) premendo il tasto verde sotto e compilando i campi richiesti.
 
 ### Vorrei modificare il contenuto di una pagina del sito. (non nei post) come faccio?
 
 1. Andare sul repository (http://github.com/gabridome.github.io) e cliccare sul file html che corrisponde alla pagina
 2. in alto a destra nella finestra di modifica c'è il simbolo della matita. E' per modificare il sito
 3. individuare il testo nel codice HTML, modificare a piacere 
-4. aprire una pull request
+4. aprire una [pull request](#cos%C3%A8-una-pull-request)
 
 ### Vorrei **modificare il contenuto di un file** sul sito. come faccio?
 
 1. Andare sul repository (http://github.com/gabridome.github.io) e cliccare sul file da cambiare
 2. in alto a destra nella finestra di modifica c'è il simbolo della matita. E' per modificare il sito
 3. individuare il testo nel codice HTML, modificare a piacere 
-4. aprire una pull request
+4. aprire una [pull request](#cos%C3%A8-una-pull-request)
 
 ### Vorrei creare una file pagina html sul sito. Come faccio?
 
@@ -136,12 +136,12 @@ Puoi seguire le istruzioni relative alla modifica della pagina (non nei post).
 
 ### Vorrei cambiare alcuni elementi del CSS come faccio?
 
-Modifica [Il foglio di stile del template](https://github.com/gabridome/gabridome.github.io/blob/master/css/clean-blog.min.css). Puoi anche modificare il codice HTML della pagina se non è una modifica che vuoi che si rifletta su tutto il sito o non vuoi creare una classe "semantica". [Qui le istruzioni per modificare i files](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+Modifica [Il foglio di stile del template](https://github.com/gabridome/gabridome.github.io/blob/master/css/clean-blog.min.css). Puoi anche modificare il codice HTML della pagina se non è una modifica che vuoi che si rifletta su tutto il sito o non vuoi creare una classe "semantica". [Qui le istruzioni per modificare i files](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
 
 ### Vorrei cambiare la struttura di tutte le pagine. come faccio?
 
 Il layout di più alto livello sta nel file **_layout/default.html** a cui quasi tutti i files si richiamano nella variabile layout. 
-Basta modificare quindi questo layout. [Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+Basta modificare quindi questo layout. [Qui le istruzioni](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
 
 ### Vorrei modificare il testo o i link nella barra di navigazione (il menù in alto)
 
@@ -163,14 +163,14 @@ Il file da modificare è
 
 **_includes/header.html**
 
-[Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+[Qui le istruzioni](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
 
 ### Vorrei modificare il piè di pagina del sito. Come faccio?
 Il file da modificare è
 
 **_includes/footer.html**
 
-[Qui le istruzioni](https://github.com/gabridome/gabridome.github.io/wiki/FAQ#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
+[Qui le istruzioni](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
 
 ### Ma io sono un esperto. Voglio usare git e jekyll
 
