@@ -1,4 +1,4 @@
-1. Elenco associati con ruolo, due righe descrittive, eventuale foto etc.
+1. [Elenco associati](membri) con ruolo, due righe descrittive, eventuale foto etc.
 2. Elenco ditte coinvolte, sia in quanto nate da progetti dei membri, sia come membri esse stesse associate
 4. Rimando ad accounts di twitter, G+, Facebook, reddit e possibile riporto in sito dei contenuti aggiornati in tempo reale nella sezione news o in una specie di timeline globale (magario tramite #assobit).
 5. Organizzazione delle news (Con richiami "---") e separazione(?) tra 
