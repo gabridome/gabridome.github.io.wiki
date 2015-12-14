@@ -61,14 +61,14 @@ ruolo: presidente AssoB.it
 3. individuare il testo nel codice HTML, modificare a piacere 
 4. aprire una pull request
 
-### Vorrei modificare il contenuto di una pagina del sito. (non nei post) come faccio?
+### Vorrei modificare il contenuto di file sul sito. come faccio?
 
 1. Andare sul repository (http://github.com/gabridome.github.io) e cliccare sul file html che corrisponde alla pagina
 2. in alto a destra nella finestra di modifica c'è il simbolo della matita. E' per modificare il sito
 3. individuare il testo nel codice HTML, modificare a piacere 
 4. aprire una pull request
 
-### Vorrei creare un file qualsiasi sul sito. Come faccio?
+### Vorrei creare una file pagina html sul sito. Come faccio?
 
 La cosa più veloce è copiare il codice html di una pagina esistente es: [about.html](https://github.com/gabridome/gabridome.github.io/blob/master/about.html) e dentro la pagina principale del repository cliccare "new file".
 Dare il nome al file e nella finestra di modifica incollare il codice e modificare il contenuto di about precedentemente copiato.
