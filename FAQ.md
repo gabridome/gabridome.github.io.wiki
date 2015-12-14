@@ -81,11 +81,14 @@ ruolo: presidente AssoB.it
 ![comparing-changes](http://gabridome.gihub.io/meta/img/comparing-changes.jpg)
 *la videata successiva vi dà la possibilità di comprare le due versioni
 
+
 ![open-a-pull-request](http://gabridome.gihub.io/meta/img/open-a-pull-request.jpg)
 *quella dopo è quella che vi dà proprio la possibilità di aprire la pull request*
 
+
 ![request opened](http://gabridome.gihub.io/meta/img/opened.jpg)
 *La richiesta è stata aperta*
+
 ### Vorrei creare una file pagina html sul sito. Come faccio?
 
 La cosa più veloce è copiare il codice html di una pagina esistente es: [about.html](https://github.com/gabridome/gabridome.github.io/blob/master/about.html) e dentro la pagina principale del repository cliccare "new file".
