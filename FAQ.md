@@ -61,7 +61,7 @@ ruolo: presidente AssoB.it
 3. individuare il testo nel codice HTML, modificare a piacere 
 4. aprire una pull request
 
-### Vorrei modificare il contenuto di file sul sito. come faccio?
+### Vorrei **modificare il contenuto di un file** sul sito. come faccio?
 
 1. Andare sul repository (http://github.com/gabridome.github.io) e cliccare sul file html che corrisponde alla pagina
 2. in alto a destra nella finestra di modifica c'è il simbolo della matita. E' per modificare il sito
