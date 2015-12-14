@@ -2,7 +2,7 @@
  
 Segue un sommario delle domande con link alle risposte:
 * [**Per cominciare**](#cosa-devo-fare-per-cominciare)
-* cos'è una pull request?
+* [**cos'è una pull request?**](#cos%C3%A8-una-pull-request)
 * [Vorrei **aggiungere un link** a un post esterno nel sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
 * [Vorrei **aggiungere un post** al sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
 * [Vorrei **modificare Una pagina** del sito (non nei post)](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
@@ -23,7 +23,7 @@ Entrate in github con le vostre credenziali e andate sul repository del sito (ad
 
 Nel momento in cui farete la prima modifica il repository del sito verrà duplicato (con un fork) sul vostro account e in realtà voi modificherete la vostra copia e aprirete delle richieste di "adozione" delle vostre modifiche dentro al repository del sito (pull requests).
 
-## Cos'è una pull request?
+### Cos'è una pull request?
 
 Come utenti non abbiamo accesso in scrittura al repository dov'è contenuto il sito.
 Github ci permette di aprire delle richieste di modifica del sito ufficiale tramite richieste ufficiali di incorporazione nel seguente modo:
