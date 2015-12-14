@@ -74,6 +74,7 @@ ruolo: presidente AssoB.it
 2. in alto a destra nella finestra di modifica c'è il simbolo della matita. E' per modificare il sito
 3. individuare il testo nel codice HTML, modificare a piacere 
 4. aprire una pull request
+
 ![propose-file-change](http://gabridome.github.io/meta/img/propose-file-change.jpg)
 *videata per salvare il contenuto e aprire una pull request al termine delle modifiche*
 
