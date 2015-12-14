@@ -6,7 +6,16 @@ il file .yml che ho preparato è nella directory _data e nella pagina about ho m
 
 il file ha la seguente struttura (con esempio)
 
+```
 - nome: Gabriele Domenichini
   ruolo: Presidente
   descrizione: Da sempre interessato alla tecnologia, dopo avere gestito i sistemi informativi di due società si è appassionato ai Bitcoin e li segue dal 2011.
   immagine:img/gabriele.domenichini.jpg
+
+- nome: Nome e Cognome #altro socio
+  ruolo: può essere semplicemente "membro"
+  descrizione: la descrizione di come il membro vuole essere conosciuto
+
+```
+
+E' solo un'idea. Darebbe secondo me al sito e all'associazione un aspetto più "umano". Nella situazione ideale ognuno potrebbe modificare il file, in quella più realistica potremmo raccogliere i dati da tutti e costruire noi il file.
