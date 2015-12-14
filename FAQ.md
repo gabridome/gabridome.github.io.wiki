@@ -74,15 +74,16 @@ ruolo: presidente AssoB.it
 2. in alto a destra nella finestra di modifica c'è il simbolo della matita. E' per modificare il sito
 3. individuare il testo nel codice HTML, modificare a piacere 
 4. aprire una pull request
-![propose-file-change](http://gabridome.gihub.io/img/propose-file-change.jpg)
+![propose-file-change](http://gabridome.gihub.io/meta/img/propose-file-change.jpg)
 *videata per salvare il contenuto e aprire una pull request al termine delle modifiche*
 
-![comparing-changes](http://gabridome.gihub.io/img/comparing-changes.jpg)
+![comparing-changes](http://gabridome.gihub.io/meta/img/comparing-changes.jpg)
 *la videata successiva vi dà la possibilità di comprare le due versioni
 
-![open-a-pull-request](http://gabridome.gihub.io/img/open-a-pull-request.jpg)
+![open-a-pull-request](http://gabridome.gihub.io/meta/img/open-a-pull-request.jpg)
 *quella dopo è quella che vi dà proprio la possibilità di aprire la pull request*
-![request opened](http://gabridome.gihub.io/img/opened.jpg)
+
+![request opened](http://gabridome.gihub.io/meta/img/opened.jpg)
 *La richiesta è stata aperta*
 ### Vorrei creare una file pagina html sul sito. Come faccio?
 
