@@ -1,7 +1,7 @@
 # Istruzioni per utenti non esperti di git
-
-http://gabridome.github.com/gabridome/gabridome.github.io) 
+ 
 Segue un sommario delle domande con link alle risposte:
+
 * [Vorrei **aggiungere un link** a un post esterno nel sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
 * [Vorrei **aggiungere un post** al sito](#vorrei-aggiungere-un-link-a-un-mio-post-su-un-altro-sito-come-faccio)
 * [Vorrei **modificare Una pagina** del sito (non nei post)](#vorrei-modificare-il-contenuto-di-una-pagina-del-sito-non-nei-post-come-faccio)
@@ -18,7 +18,9 @@ Segue un sommario delle domande con link alle risposte:
 
 ### Cosa devo fare per cominciare
 Unico prerequisito è essere iscritti a [github](http://github.com).
-Entrate in github con le vostre credenziali e andate sul repository del sito (adesso è provvisoriamente) https://github.com/gabridome/gabridome.github.io. Lì troverete i file del sito che potrete modificare
+Entrate in github con le vostre credenziali e andate sul repository del sito (adesso è provvisoriamente https://github.com/gabridome/gabridome.github.io). Lì troverete i file del sito che potrete modificare.
+
+Nel momento in cui farete la prima modifica il repository del sito verrà duplicato (con un fork) sul vostro account e in realtà voi modificherete la vostra copia e aprirete delle richieste di "adozione" delle vostre modifiche dentro al repository del sito (pull requests).
 
 ### Vorrei aggiungere un link a un mio post su un altro sito. come faccio?
 
