@@ -78,16 +78,22 @@ ruolo: presidente AssoB.it
 ![propose-file-change](http://gabridome.github.io/meta/img/propose-file-change.jpg)
 *videata per salvare il contenuto e aprire una pull request al termine delle modifiche*
 
+---
+
 ![comparing-changes](http://gabridome.github.io/meta/img/comparing-changes.jpg)
 *la videata successiva vi dà la possibilità di comprare le due versioni
 
+---
 
 ![open-a-pull-request](http://gabridome.github.io/meta/img/open-a-pull-request.jpg)
 *quella dopo è quella che vi dà proprio la possibilità di aprire la pull request*
 
+---
 
-![request opened](http://gabridome.gihub.io/meta/img/opened.jpg)
+![request opened](http://gabridome.github.io/meta/img/opened.jpg)
 *La richiesta è stata aperta*
+
+---
 
 ### Vorrei creare una file pagina html sul sito. Come faccio?
 
